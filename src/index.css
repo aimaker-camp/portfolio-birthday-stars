@@ -1,0 +1,24 @@
+/* 星空生日卡 ・ Dark neon cosmic theme */
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body {
+  background: #050015;
+  color: #f8f5ff;
+  font-family: 'Noto Sans TC', system-ui, sans-serif;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+body {
+  background:
+    radial-gradient(ellipse at 20% 0%, rgba(168, 85, 247, 0.35), transparent 50%),
+    radial-gradient(ellipse at 80% 100%, rgba(236, 72, 153, 0.3), transparent 50%),
+    radial-gradient(ellipse at 50% 50%, rgba(99, 102, 241, 0.2), transparent 60%),
+    #050015;
+  min-height: 100vh;
+}
+
+button { font-family: inherit; cursor: pointer; border: none; outline: none; }
+input, textarea { font-family: inherit; }
