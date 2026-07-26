@@ -118,7 +118,7 @@ export default function App() {
   return (
     <div className="cosmos">
       <header className="topbar">
-        <a href="https://ai-class-summer.vercel.app/portfolio" className="back-link">
+        <a href="https://themakerscamp.com/portfolio" className="back-link">
           ← Back to portfolio
         </a>
         <span className="brand-tag">AI 造物營 ・ 範例</span>
@@ -191,7 +191,7 @@ export default function App() {
 
       <footer className="cosmos-footer">
         <p>這個作品是 AI 做的 ・ 你的孩子上完 4 週課,也能做出自己的版本</p>
-        <a href="https://ai-class-summer.vercel.app/#register" className="cta-button">
+        <a href="https://themakerscamp.com/#register" className="cta-button">
           看看 AI 造物營 →
         </a>
       </footer>
